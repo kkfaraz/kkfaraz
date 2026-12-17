@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/kkfaraz/"><picture><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Connect-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=linkedin&amp;logoColor=E5E7EB"></picture></a>
   <a href="mailto:khokharfaraz54@gmail.com"><picture><img alt="Email Muhammad Faraz KK" src="https://img.shields.io/badge/Email-Contact-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=gmail&amp;logoColor=E5E7EB"></picture></a>
   <a href="https://kkfaraz.github.io/Portfolio/"><picture><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-View-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=githubpages&amp;logoColor=E5E7EB"></picture></a>
+  <a href="https://cal.com/faraz-khokhar-4ccg6r"><picture><img alt="Book a call with Cal.com" src="https://img.shields.io/badge/Book%20a%20call-Cal.com-1F2937?style=for-the-badge&amp;labelColor=0B1020"></picture></a>
 </div>
 
 ## About
@@ -27,10 +28,10 @@
 | Project | Problem, Solution & Why It Matters | Stack |
 |---|---|---|
 | [FYP Novel Object Detection](https://github.com/kkfaraz/fyp-novel-object-detection) — Open source | Training-free novel object detection combines semantic reasoning and spatial refinement; the FYP won 1st place out of 70 groups. | GroundingDINO, CLIP, BLIP, SAM, Mask R-CNN |
-| WH-Scanner — Production (private) | Automates Meta Ad Library scraping and Shopify-store discovery to bring research and discovery into one workflow. | Python |
-| Corithm — Production (private) | AI collaboration platform with autonomous ticket detection, ETA tracking, and contextual vector memory. | Python, TypeScript |
+| [OSOD Benchmark](https://github.com/kkfaraz/osod-benchmark) — Open source | Unifies detector, vision-language, and foundation segmentation models in an open-set evaluation pipeline. | Python, PyTorch |
+| WH-Scanner — Production (private) | Automates data-collection and discovery workflows, reducing repetitive manual research. | Python |
+| Corithm — Production (private) | AI collaboration workflows with autonomous ticket detection, ETA tracking, and contextual assistance. | Python, TypeScript |
 | [District Financial EDA](https://github.com/kkfaraz/Exploratory-Data-Analysis-Statistical-Testing) — Open source | Applies exploratory analysis and statistical testing to district-level financial data from KP, Pakistan. | Jupyter Notebook |
-| [Software Houses Data Analysis](https://github.com/kkfaraz/Software-Houses-in-Major-Pakistani-Cities-Data-Analysis) — Open source | Analyzes and visualizes software houses across major Pakistani cities to surface sector patterns. | Jupyter Notebook |
 
 ## Research
 
