@@ -1,14 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0B1020&amp;height=145&amp;section=header&amp;text=Muhammad%20Faraz%20KK&amp;fontSize=34&amp;fontColor=A5B4FC&amp;animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=E5E7EB&amp;height=145&amp;section=header&amp;text=Muhammad%20Faraz%20KK&amp;fontSize=34&amp;fontColor=0B1020&amp;animation=fadeIn">
-  <img alt="Muhammad Faraz KK — AI/ML Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=E5E7EB&amp;height=145&amp;section=header&amp;text=Muhammad%20Faraz%20KK&amp;fontSize=34&amp;fontColor=0B1020&amp;animation=fadeIn">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0B1020&amp;height=145&amp;section=header&amp;text=Muhammad%20Faraz%20KK&amp;fontSize=34&amp;fontColor=A5B4FC&amp;animation=fadeIn">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=E5E7EB&amp;height=145&amp;section=header&amp;text=Muhammad%20Faraz%20KK&amp;fontSize=34&amp;fontColor=0B1020&amp;animation=fadeIn">
+    <img alt="Muhammad Faraz KK — AI/ML Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=E5E7EB&amp;height=145&amp;section=header&amp;text=Muhammad%20Faraz%20KK&amp;fontSize=34&amp;fontColor=0B1020&amp;animation=fadeIn">
+  </picture>
 
-AI/ML Engineer building<br>Agentic Systems, Computer Vision Pipelines & Local-First Automation.
+  <p>AI/ML Engineer building<br>Agentic Systems, Computer Vision Pipelines &amp; Local-First Automation.</p>
 
-<a href="https://www.linkedin.com/in/kkfaraz/"><picture><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Connect-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=linkedin&amp;logoColor=E5E7EB"></picture></a>
-<a href="mailto:khokharfaraz54@gmail.com"><picture><img alt="Email Muhammad Faraz KK" src="https://img.shields.io/badge/Email-Contact-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=gmail&amp;logoColor=E5E7EB"></picture></a>
-<a href="https://kkfaraz.github.io/Portfolio/"><picture><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-View-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=githubpages&amp;logoColor=E5E7EB"></picture></a>
+  <a href="https://www.linkedin.com/in/kkfaraz/"><picture><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Connect-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=linkedin&amp;logoColor=E5E7EB"></picture></a>
+  <a href="mailto:khokharfaraz54@gmail.com"><picture><img alt="Email Muhammad Faraz KK" src="https://img.shields.io/badge/Email-Contact-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=gmail&amp;logoColor=E5E7EB"></picture></a>
+  <a href="https://kkfaraz.github.io/Portfolio/"><picture><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-View-1F2937?style=for-the-badge&amp;labelColor=0B1020&amp;logo=githubpages&amp;logoColor=E5E7EB"></picture></a>
+</div>
 
 ## About
 
@@ -47,17 +49,38 @@ Badge palette: `#0B1020` (navy), `#1F2937` (slate), `#E5E7EB` (light gray), `#A5
 
 ## Analytics & Resilience
 
-<picture><img alt="GitHub stats for Muhammad Faraz KK" src="https://github-readme-stats.vercel.app/api?username=kkfaraz&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true"></picture>
-<picture><img alt="GitHub contribution streak for Muhammad Faraz KK" src="https://streak-stats.demolab.com?user=kkfaraz&amp;theme=tokyonight&amp;hide_border=true"></picture>
-<picture><img alt="Most-used languages for Muhammad Faraz KK, in compact layout" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkfaraz&amp;layout=compact&amp;hide=html,css&amp;theme=tokyonight&amp;hide_border=true"></picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kkfaraz&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=kkfaraz&amp;show_icons=true&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0B1020&amp;text_color=1F2937&amp;icon_color=4F46E5&amp;border_color=E5E7EB&amp;hide_border=false">
+    <img height="165" alt="GitHub stats for Muhammad Faraz KK" src="https://github-readme-stats.vercel.app/api?username=kkfaraz&amp;show_icons=true&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0B1020&amp;text_color=1F2937&amp;icon_color=4F46E5&amp;border_color=E5E7EB&amp;hide_border=false">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kkfaraz&amp;hide=html,css,php,hack&amp;langs_count=4&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kkfaraz&amp;hide=html,css,php,hack&amp;langs_count=4&amp;layout=compact&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0B1020&amp;text_color=1F2937&amp;icon_color=4F46E5&amp;border_color=E5E7EB&amp;hide_border=false">
+    <img height="165" alt="Top four visible languages for Muhammad Faraz KK, excluding HTML, CSS, PHP, and Hack" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkfaraz&amp;hide=html,css,php,hack&amp;langs_count=4&amp;layout=compact&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0B1020&amp;text_color=1F2937&amp;icon_color=4F46E5&amp;border_color=E5E7EB&amp;hide_border=false">
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kkfaraz&amp;theme=tokyonight&amp;hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=kkfaraz&amp;theme=default&amp;background=ffffff&amp;border=E5E7EB&amp;stroke=E5E7EB&amp;ring=4F46E5&amp;fire=4F46E5&amp;currStreakLabel=1F2937&amp;sideLabels=1F2937&amp;dates=1F2937&amp;hide_border=false">
+    <img alt="GitHub contribution streak for Muhammad Faraz KK" src="https://streak-stats.demolab.com?user=kkfaraz&amp;theme=default&amp;background=ffffff&amp;border=E5E7EB&amp;stroke=E5E7EB&amp;ring=4F46E5&amp;fire=4F46E5&amp;currStreakLabel=1F2937&amp;sideLabels=1F2937&amp;dates=1F2937&amp;hide_border=false">
+  </picture>
+  <br>
+  <sub><em>Public-repo stats shown above; private production AI/ML contributions are reflected on my GitHub contribution graph below.</em></sub>
+</div>
 
 <!-- If public endpoints throttle, self-host github-readme-stats on Vercel.
 count_private=true works only on a self-hosted instance with a PAT. -->
 
 ## Contribution Snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kkfaraz/kkfaraz/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kkfaraz/kkfaraz/output/github-contribution-grid-snake.svg">
-  <img alt="Animated snake traversing Muhammad Faraz KK's GitHub contribution graph" src="https://raw.githubusercontent.com/kkfaraz/kkfaraz/output/github-contribution-grid-snake.svg">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kkfaraz/kkfaraz/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kkfaraz/kkfaraz/output/github-contribution-grid-snake.svg">
+    <img alt="Animated snake traversing Muhammad Faraz KK's GitHub contribution graph" src="https://raw.githubusercontent.com/kkfaraz/kkfaraz/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
